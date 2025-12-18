@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessibility Tool</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>♿ Accessibility Tool</h1>
+    <p>Making digital content inclusive for everyone</p>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <h2>📝 Text Simplification</h2>
+        <textarea id="textInput" rows="4"
+        placeholder="Enter complex text here..."></textarea>
+        <button onclick="simplifyText()">Simplify</button>
+        <div id="textResult" class="output"></div>
+    </section>
+
+    <section class="card">
+        <h2>🔊 Text to Speech</h2>
+        <textarea id="speechText" rows="3"
+        placeholder="Enter text to read aloud..."></textarea>
+        <button onclick="readAloud()">Read</button>
+        <button class="secondary" onclick="stopSpeech()">Stop</button>
+    </section>
+
+    <section class="card">
+        <h2>⚙️ Accessibility Settings</h2>
+        <button onclick="toggleContrast()">Toggle High Contrast</button>
+        <p class="hint">Improves visibility for visually impaired users</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025 Accessibility Tool | Built with FastAPI</p>
+</footer>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
